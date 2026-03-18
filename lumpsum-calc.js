@@ -3,19 +3,22 @@
 // choosing a shorter term from the beginning, or paying different
 // lump sum amounts at different intervals. 
 
-// input basic information here
-const price_total = 3200000
-const fraction_to_loan = 0.7
-const interest_rate = 0.0325
-const loan_term_years = 30
-const loan_term_months = 0
+// ------------- input basic information here -------------
+const price_total = 3200000 // price of your property
+const fraction_to_loan = 0.7 // for example, 0.7 means taking a loan of 70% the price of your property
+const interest_rate = 0.0325 
+const loan_term_years = 30 
+const loan_term_months = 0 // added to loan_term_years * 12
 
 // input lump sums and intervals (in months) for comparison
+// for example, lump_sum_A = 60000 and interval_A = 12 means a sum of 60k 
+// is paid every 12 months, excluding the first month, after interest payment. 
 const lump_sum_A = 60000
 const interval_A = 12
 const lump_sum_B = 5000
 const interval_B = 1
-// if you wish to find the total interest paid for paying X amount monthly
+
+// if you wish to find the total interest paid for paying X amount monthly.
 const monthly_payment_for_comparison_C = 14745
 
 // ------------- basic information expanded -------------
